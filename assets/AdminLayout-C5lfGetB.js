@@ -1,0 +1,1 @@
+import{k as t,o as r,aa as n,q as a,ab as s}from"./index-Depf1v4S.js";import{p as c}from"./performLoginCheck-TmUxoer3.js";const f=t({__name:"AdminLayout",setup(p){const o=s();return c(o),(m,u)=>{const e=n("RouterView");return a(),r(e)}}});export{f as default};

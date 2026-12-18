@@ -1,0 +1,1 @@
+import{n as r}from"./index-Depf1v4S.js";const s=1e3*30,o=new Map;async function i(e){const a=r();try{const t=o.get(e);if(!t||t.timestamp<Date.now()-s)try{const n=await a.getConventionForms(e);return o.set(e,{timestamp:Date.now(),value:n}),n}catch{return}return t.value}catch{return}}export{i as u};
